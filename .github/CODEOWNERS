@@ -1,0 +1,13 @@
+# Daftar pemilik kode (Code Owners) untuk perlindungan atribusi dan tata kelola repositori.
+# Owner menggunakan handle GitHub resmi (@baguspradita).
+
+# Berkas atribusi pengembang dan pengujian penjaga
+/config/attribution.php @baguspradita
+/resources/views/components/developer-credit.blade.php @baguspradita
+/tests/Feature/DeveloperAttributionTest.php @baguspradita
+
+# Dokumentasi dan tata kelola repositori
+/AUTHORS.md @baguspradita
+/README.md @baguspradita
+/.github/CODEOWNERS @baguspradita
+/.github/workflows/ci.yml @baguspradita
